@@ -19,7 +19,7 @@ pre: " <b> 1.11. </b> "
 | 3 | - Deployment with GitHub Actions, no access keys <br> - Added a profile page | 11/24/2026 | 11/24/2026 | [GitHub Actions OIDC with AWS](https://docs.github.com/actions/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-amazon-web-services) |
 | 4 | - Users can stop a running analysis <br> - Saving contract details no longer starts the analysis; the user starts it <br> - Fixed bugs in the upload and analysis flow | 11/25/2026 | 11/25/2026 | |
 | 5 | - Highlighted risky clauses in Word files, compared two contract versions, added suggested chatbot questions <br> - Showed a clear error when the AI side is off <br> - Users can delete a contract version | 11/26/2026 | 11/26/2026 | |
-| 6 | - Read the FCAJ report rules <br> - Started the workshop report | 11/27/2026 | 11/27/2026 | [FCAJ project requirements](https://hcm-rules.awsfcaj.com/project) |
+| 6 | - Read the FCAJ report rules <br> - Started the workshop report <br> - Did the workshop clean-up part: deleted the AWS resources, took screenshots of each step, then rebuilt them | 11/27/2026 | 11/27/2026 | [FCAJ project requirements](https://hcm-rules.awsfcaj.com/project) |
 
 ### Week 11 Achievements:
 

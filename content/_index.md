@@ -18,13 +18,13 @@ chapter: false
 
 &emsp; **Major:** Software Engineering
 
-&emsp; **Class:** CloudFive Group
+&emsp; **Class:** FCAJ - FPT - Season 4
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 09/14/2026 to 12/06/2026
+&emsp; **Internship Duration:** From 09/14/2026 to 12/14/2026
 
 ![Your profile picture](/images/avatar.png)
 

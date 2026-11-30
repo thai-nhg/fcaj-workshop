@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **Amazon Web Services Vietnam (First Cloud AI Journey programme)** from **09/21/2026** to
+During my internship at **Amazon Web Services Vietnam (First Cloud AI Journey programme)** from **09/14/2026** to
 **12/14/2026**, I worked on the **ContractGuard – AI contract risk analysis on AWS** project as a **Software Engineer**,
 responsible for the web app (.NET backend, React frontend) and its deployment on AWS.
 Through the project I improved my programming, system design, AWS and documentation skills.

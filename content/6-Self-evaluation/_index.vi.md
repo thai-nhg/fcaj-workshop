@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong thời gian thực tập tại **Amazon Web Services Việt Nam (chương trình First Cloud AI Journey)** từ **21/09/2026**
+Trong thời gian thực tập tại **Amazon Web Services Việt Nam (chương trình First Cloud AI Journey)** từ **14/09/2026**
 đến **14/12/2026**, tôi tham gia dự án **ContractGuard – phân tích rủi ro hợp đồng bằng AI trên AWS** với vai trò
 **Software Engineer**, phụ trách web (backend .NET, frontend React) và triển khai lên AWS.
 Qua dự án, tôi cải thiện kỹ năng lập trình, thiết kế hệ thống, sử dụng dịch vụ AWS và viết tài liệu.
