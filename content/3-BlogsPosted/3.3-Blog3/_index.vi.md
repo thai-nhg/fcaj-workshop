@@ -1,31 +1,37 @@
 ---
 title: "Blog 3"
-date: 2024-01-01
-weight: 1
+date: 2026-11-29
+weight: 3
 chapter: false
 pre: " <b> 3.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
-# SESSION POLICIES TRONG AMAZON EKS POD IDENTITY
+# Kiến trúc AWS Serverless
 
-Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+&emsp; **Link bài đăng:** [https://www.facebook.com/groups/awsstudygroupfcj/permalink/2353172765447682/](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2353172765447682/)
 
-Các điểm chính cần nắm:
+&emsp; **Ngày đăng:** 29/11/2026
 
-* Session policy là một IAM policy inline được chỉ định khi tạo hoặc cập nhật Pod Identity association.
-* Quyền hiệu quả = intersection (giao) giữa permissions của IAM role và session policy → session policy chỉ có thể thu hẹp, không thể mở rộng quyền.
-* Giúp tránh tình trạng over-permissioning khi reuse chung một IAM role cho nhiều workloads có nhu cầu khác nhau.
-* Hỗ trợ cả same-account và cross-account (qua IAM role chaining).
-* Giảm đáng kể số lượng IAM roles cần quản lý, tránh chạm giới hạn quota IAM trong cluster lớn.
-* Cấu hình dễ dàng qua AWS Management Console, AWS CLI hoặc AWS SDK khi tạo association giữa Kubernetes ServiceAccount và IAM role.
+&emsp; **Chủ đề / dịch vụ AWS:** Kiến trúc AWS Serverless – Xây dựng công cụ rút gọn URL với API Gateway, Lambda và DynamoDB
 
-Tính năng này đặc biệt hữu ích khi bạn có nhiều ứng dụng chạy trên cùng một IAM role nhưng cần giới hạn quyền khác nhau (ví dụ: một pod chỉ đọc S3 bucket cụ thể, pod khác chỉ gọi một số API nhất định).
+### Tóm tắt
 
-...Hình ảnh...
+Bài viết chia sẻ dự án thực hành xây dựng một công cụ rút gọn URL hoạt động trên AWS Serverless trong khoảng 30 phút. Dự án minh họa cách xây dựng ứng dụng có khả năng mở rộng, chi phí thấp mà không cần quản lý server, phù hợp với người mới học AWS.
 
-...Link...
+### Nội dung chính
 
-...Hướng dẫn...
+* Kiến trúc: Sử dụng API Gateway để nhận request, Lambda để xử lý logic và DynamoDB để lưu mã rút gọn cùng URL gốc.
+* Triển khai: Lambda sử dụng Python và DynamoDB để tìm URL gốc, sau đó trả về HTTP 302 để chuyển hướng người dùng.
+* Bài học chính: Thiết kế bảng DynamoDB đơn giản, truyền tham số URL qua API Gateway và cấu hình quyền IAM.
+* Tối ưu chi phí: Tận dụng AWS Free Tier cho Lambda và DynamoDB, đồng thời thiết lập Budget Alert để theo dõi chi phí.
+
+### Hình ảnh minh họa
+
+![Ảnh chụp bài đăng](/images/3-BlogsPosted/blog3.png)
+
+### Tài liệu tham khảo
+
+1. [AWS Free Tier](https://aws.amazon.com/free/serverless)
+2. [Theo dõi Free Tier (AWS Billing)](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/tracking-free-tier-usage.html)
+3. [Lambda proxy integration cho HTTP API](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-develop-integrations-lambda.html)
+4. [Boto3 DynamoDB get_item](https://docs.aws.amazon.com/boto3/latest/reference/services/dynamodb/table/get_item.html)

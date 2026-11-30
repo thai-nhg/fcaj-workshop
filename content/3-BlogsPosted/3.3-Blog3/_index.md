@@ -1,31 +1,37 @@
 ---
 title: "Blog 3"
-date: 2024-01-01
-weight: 1
+date: 2026-11-29
+weight: 3
 chapter: false
 pre: " <b> 3.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# SESSION POLICIES IN AMAZON EKS POD IDENTITY
+# AWS Serverless Architecture
 
-Amazon EKS Pod Identity has recently added the session policies feature, allowing you to narrow IAM permissions flexibly and precisely for each pod without needing to create many separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+&emsp; **Post link:** [https://www.facebook.com/groups/awsstudygroupfcj/permalink/2353172765447682/](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2353172765447682/)
 
-Key points to know:
+&emsp; **Published on:** 11/29/2026
 
-* A session policy is an inline IAM policy specified when creating or updating a Pod Identity association.
-* Effective permissions = intersection between the IAM role permissions and the session policy → the session policy can only narrow permissions, not expand them.
-* Helps avoid over-permissioning when reusing a single IAM role for multiple workloads with different needs.
-* Supports both same-account and cross-account (via IAM role chaining).
-* Significantly reduces the number of IAM roles that need to be managed, helping avoid hitting IAM quota limits in large clusters.
-* Easily configured through the AWS Management Console, AWS CLI, or AWS SDK when creating an association between a Kubernetes ServiceAccount and an IAM role.
+&emsp; **Topic / AWS service:** AWS Serverless Architecture – URL Shortener using API Gateway, Lambda, and DynamoDB
 
-This feature is especially useful when you have many applications running on the same IAM role but need different permission restrictions (for example: one pod only reads a specific S3 bucket, another pod only calls certain APIs).
+### Summary
 
-...Image...
+The article describes a hands-on project that builds a working URL Shortener on AWS Serverless in approximately 30 minutes. It demonstrates how to create a scalable, low-cost application without managing servers, making it suitable for beginners learning AWS cloud services.
 
-...Link...
+### Key points
 
-...Guide...
+* Architecture: Uses Amazon API Gateway to receive requests, AWS Lambda to process them, and Amazon DynamoDB to store short codes and original URLs.
+* Implementation: Lambda uses Python and DynamoDB to retrieve the original URL and returns an HTTP 302 redirect.
+* Key Lessons: Simple DynamoDB table design, passing URL parameters through API Gateway, and configuring IAM permissions.
+* Cost Optimization: Leverages AWS Free Tier benefits for Lambda and DynamoDB, while recommending AWS Budget Alerts to monitor costs.
+
+### Illustration
+
+![Screenshot of the post](/images/3-BlogsPosted/blog3.png)
+
+### References
+
+1. [AWS Free Tier](https://aws.amazon.com/free/serverless)
+2. [Theo dõi Free Tier (AWS Billing)](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/tracking-free-tier-usage.html)
+3. [Lambda proxy integration cho HTTP API](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-develop-integrations-lambda.html)
+4. [Boto3 DynamoDB get_item](https://docs.aws.amazon.com/boto3/latest/reference/services/dynamodb/table/get_item.html)

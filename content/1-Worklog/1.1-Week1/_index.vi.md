@@ -1,59 +1,39 @@
 ---
 title: "Worklog Tuần 1"
-date: 2024-01-01
+date: 2026-01-01
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 1
 
-### Mục tiêu tuần 1:
+* Tự tìm hiểu AWS tại nhà trước khi lên văn phòng (tuần này chưa lên văn phòng).
+* Nắm khái niệm điện toán đám mây và hạ tầng toàn cầu của AWS.
+* Biết các nhóm dịch vụ cốt lõi và cách AWS tính tiền.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Các công việc đã làm trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ Hai | - Tìm hiểu điện toán đám mây là gì <br> - Ba mô hình dịch vụ: IaaS, PaaS, SaaS <br> - Lợi ích so với tự mua máy chủ: trả theo mức dùng, mở rộng nhanh | 14/09/2026 | 14/09/2026 | [What is cloud computing?](https://aws.amazon.com/what-is-cloud-computing/) |
+| Thứ Ba | - Tìm hiểu hạ tầng toàn cầu của AWS: <br>&emsp; + Region, Availability Zone <br>&emsp; + Edge location (dùng cho CloudFront) <br> - Cách chọn Region: độ trễ, giá, dịch vụ có sẵn | 15/09/2026 | 15/09/2026 | [AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/) |
+| Thứ Tư | - Tổng quan các nhóm dịch vụ cốt lõi: <br>&emsp; + Compute: Amazon EC2 <br>&emsp; + Lưu trữ: Amazon S3 <br>&emsp; + Cơ sở dữ liệu: Amazon RDS <br>&emsp; + Mạng và bảo mật: Amazon VPC, IAM | 16/09/2026 | 16/09/2026 | [Overview of Amazon Web Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html) |
+| Thứ Năm | - Tìm hiểu mô hình trách nhiệm chia sẻ: AWS lo phần hạ tầng, người dùng lo dữ liệu và cấu hình <br> - Cách tính giá: On-Demand, Savings Plans, Spot <br> - Free Tier và cách tránh phát sinh chi phí ngoài ý muốn | 17/09/2026 | 17/09/2026 | [Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/), [AWS Pricing](https://aws.amazon.com/pricing/) |
+| Thứ Sáu | - Học khóa AWS Cloud Practitioner Essentials trên AWS Skill Builder <br> - Ghi chú lại các khái niệm chính để chuẩn bị cho tuần đầu lên văn phòng | 18/09/2026 | 18/09/2026 | [AWS Skill Builder](https://skillbuilder.aws/) |
 
+### Kết quả đạt được tuần 1
 
-### Kết quả đạt được tuần 1:
+* Hiểu điện toán đám mây là gì và vì sao doanh nghiệp chuyển lên cloud.
+* Phân biệt được Region, Availability Zone và edge location.
+* Biết vai trò của các dịch vụ cốt lõi: EC2, S3, RDS, VPC, IAM.
+* Hiểu mô hình trách nhiệm chia sẻ và các cách tính giá cơ bản của AWS.
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+### Tài liệu tham khảo
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+1. [What is cloud computing? – AWS](https://aws.amazon.com/what-is-cloud-computing/)
+2. [AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
+3. [Overview of Amazon Web Services (whitepaper)](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html)
+4. [AWS Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/)
+5. [AWS Pricing](https://aws.amazon.com/pricing/)
+6. [AWS Skill Builder](https://skillbuilder.aws/)

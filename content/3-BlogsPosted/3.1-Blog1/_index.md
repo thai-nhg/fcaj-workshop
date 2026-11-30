@@ -1,31 +1,38 @@
 ---
 title: "Blog 1"
-date: 2024-01-01
+date: 2026-11-28
 weight: 1
 chapter: false
 pre: " <b> 3.1. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# SESSION POLICIES IN AMAZON EKS POD IDENTITY
+# Amazon Web Services (AWS) Lambda – Serverless Computing
 
-Amazon EKS Pod Identity has recently added the session policies feature, allowing you to narrow IAM permissions flexibly and precisely for each pod without needing to create many separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+&emsp; **Post link:** [https://www.facebook.com/groups/awsstudygroupfcj/permalink/2352167218881570/](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2352167218881570/)
 
-Key points to know:
+&emsp; **Published on:** 11/28/2026
 
-* A session policy is an inline IAM policy specified when creating or updating a Pod Identity association.
-* Effective permissions = intersection between the IAM role permissions and the session policy → the session policy can only narrow permissions, not expand them.
-* Helps avoid over-permissioning when reusing a single IAM role for multiple workloads with different needs.
-* Supports both same-account and cross-account (via IAM role chaining).
-* Significantly reduces the number of IAM roles that need to be managed, helping avoid hitting IAM quota limits in large clusters.
-* Easily configured through the AWS Management Console, AWS CLI, or AWS SDK when creating an association between a Kubernetes ServiceAccount and an IAM role.
+&emsp; **Topic / AWS service:** AWS Lambda
 
-This feature is especially useful when you have many applications running on the same IAM role but need different permission restrictions (for example: one pod only reads a specific S3 bucket, another pod only calls certain APIs).
+### Summary
 
-...Image...
+The article introduces AWS Lambda, a serverless computing service that allows developers to run code without managing servers. It is designed for beginners who want to understand serverless architecture, automatic scaling, and cost optimization.
 
-...Link...
+### Key points
 
-...Guide...
+* How It Works: Executes code automatically in response to events through functions and triggers.
+* Key Features: Serverless computing, automatic scaling, pay-per-use pricing, and integration with AWS services such as S3, SQS, and API Gateway.
+* Pricing: Charges based on the number of requests and execution duration.
+* Use Cases: File processing, REST APIs, data processing, task automation, and notifications.
+* Advantages & Limitations: Reduces server management and scales automatically, but has a 15-minute execution limit and potential cold starts.
+* Getting Started: Create a Lambda function, connect it to API Gateway or S3, and monitor execution logs using CloudWatch.
+
+
+### Illustration
+
+![Screenshot of the post](/images/3-BlogsPosted/blog1.png)
+
+### References
+
+1. [AWS - AWS Lambda Pricing](https://aws.amazon.com/lambda/pricing/)
+2. [AWS - Lambda quotas](https://docs.aws.amazon.com/lambda/latest/dg/limits.html)

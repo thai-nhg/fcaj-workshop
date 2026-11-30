@@ -1,31 +1,37 @@
 ---
 title: "Blog 1"
-date: 2024-01-01
+date: 2026-11-28
 weight: 1
 chapter: false
 pre: " <b> 3.1. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
-# SESSION POLICIES TRONG AMAZON EKS POD IDENTITY
+# AWS Lambda – Điện toán Serverless
 
-Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+&emsp; **Link bài đăng:** [https://www.facebook.com/groups/awsstudygroupfcj/permalink/2352167218881570/](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2352167218881570/)
 
-Các điểm chính cần nắm:
+&emsp; **Ngày đăng:** 28/11/2026
 
-* Session policy là một IAM policy inline được chỉ định khi tạo hoặc cập nhật Pod Identity association.
-* Quyền hiệu quả = intersection (giao) giữa permissions của IAM role và session policy → session policy chỉ có thể thu hẹp, không thể mở rộng quyền.
-* Giúp tránh tình trạng over-permissioning khi reuse chung một IAM role cho nhiều workloads có nhu cầu khác nhau.
-* Hỗ trợ cả same-account và cross-account (qua IAM role chaining).
-* Giảm đáng kể số lượng IAM roles cần quản lý, tránh chạm giới hạn quota IAM trong cluster lớn.
-* Cấu hình dễ dàng qua AWS Management Console, AWS CLI hoặc AWS SDK khi tạo association giữa Kubernetes ServiceAccount và IAM role.
+&emsp; **Chủ đề / dịch vụ AWS:** AWS Lambda
 
-Tính năng này đặc biệt hữu ích khi bạn có nhiều ứng dụng chạy trên cùng một IAM role nhưng cần giới hạn quyền khác nhau (ví dụ: một pod chỉ đọc S3 bucket cụ thể, pod khác chỉ gọi một số API nhất định).
+### Tóm tắt
 
-...Hình ảnh...
+Bài viết giới thiệu AWS Lambda, dịch vụ serverless cho phép lập trình viên chạy code trên cloud mà không cần quản lý server. Nội dung dành cho người mới tìm hiểu về kiến trúc serverless, khả năng tự động mở rộng và tối ưu chi phí.
 
-...Link...
+### Nội dung chính
 
-...Hướng dẫn...
+* Cách hoạt động: Tự động thực thi code khi có sự kiện xảy ra thông qua Function và Trigger.
+* Tính năng chính: Không cần quản lý server, tự động mở rộng, trả phí theo mức sử dụng và tích hợp với các dịch vụ AWS như S3, SQS và API Gateway.
+* Chi phí: Tính dựa trên số lượng request và thời gian thực thi.
+* Ứng dụng thực tế: Xử lý file, xây dựng REST API, xử lý dữ liệu, tự động hóa tác vụ và gửi thông báo.
+* Ưu điểm và hạn chế: Giảm công việc quản lý server, tự động scale nhưng giới hạn thời gian chạy tối đa 15 phút và có thể gặp hiện tượng Cold Start.
+* Bắt đầu sử dụng: Tạo Lambda Function, kết nối với API Gateway hoặc S3 và theo dõi log bằng CloudWatch.
+
+### Hình ảnh minh họa
+
+![Ảnh chụp bài đăng](/images/3-BlogsPosted/blog1.png)
+
+### Tài liệu tham khảo
+
+1. [AWS - AWS Lambda Pricing](https://aws.amazon.com/lambda/pricing/)
+2. [AWS - Lambda quotas](https://docs.aws.amazon.com/lambda/latest/dg/limits.html)

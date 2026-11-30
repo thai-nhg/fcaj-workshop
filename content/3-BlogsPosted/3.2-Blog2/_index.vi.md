@@ -1,31 +1,37 @@
 ---
 title: "Blog 2"
-date: 2024-01-01
-weight: 1
+date: 2026-11-28
+weight: 2
 chapter: false
 pre: " <b> 3.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
-# SESSION POLICIES TRONG AMAZON EKS POD IDENTITY
+# Amazon Bedrock Guardrails
 
-Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+&emsp; **Link bài đăng:** [https://www.facebook.com/groups/awsstudygroupfcj/permalink/2352694998828792/](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2352694998828792/)
 
-Các điểm chính cần nắm:
+&emsp; **Ngày đăng:** 28/11/2026
 
-* Session policy là một IAM policy inline được chỉ định khi tạo hoặc cập nhật Pod Identity association.
-* Quyền hiệu quả = intersection (giao) giữa permissions của IAM role và session policy → session policy chỉ có thể thu hẹp, không thể mở rộng quyền.
-* Giúp tránh tình trạng over-permissioning khi reuse chung một IAM role cho nhiều workloads có nhu cầu khác nhau.
-* Hỗ trợ cả same-account và cross-account (qua IAM role chaining).
-* Giảm đáng kể số lượng IAM roles cần quản lý, tránh chạm giới hạn quota IAM trong cluster lớn.
-* Cấu hình dễ dàng qua AWS Management Console, AWS CLI hoặc AWS SDK khi tạo association giữa Kubernetes ServiceAccount và IAM role.
+&emsp; **Chủ đề / dịch vụ AWS:** Amazon Bedrock Guardrails – Lớp bảo vệ ứng dụng GenAI
 
-Tính năng này đặc biệt hữu ích khi bạn có nhiều ứng dụng chạy trên cùng một IAM role nhưng cần giới hạn quyền khác nhau (ví dụ: một pod chỉ đọc S3 bucket cụ thể, pod khác chỉ gọi một số API nhất định).
+### Tóm tắt
 
-...Hình ảnh...
+Bài viết giới thiệu Amazon Bedrock Guardrails, một lớp bảo vệ có thể cấu hình nhằm giúp ứng dụng GenAI tránh nội dung độc hại, prompt injection, rò rỉ thông tin nhạy cảm và hiện tượng AI tạo thông tin sai lệch (hallucination). Nội dung dành cho các nhà phát triển muốn xây dựng ứng dụng AI an toàn và đáng tin cậy.
 
-...Link...
+### Nội dung chính
 
-...Hướng dẫn...
+* Sáu cơ chế bảo vệ: Lọc nội dung, chặn chủ đề, lọc từ khóa, bảo vệ thông tin nhạy cảm, kiểm tra tính chính xác theo tài liệu nguồn và kiểm tra suy luận logic.
+* Lợi ích chính: Bảo vệ nhiều ứng dụng và mô hình AI, phát hiện prompt attack, lọc dữ liệu nhạy cảm và kiểm tra độ tin cậy của câu trả lời.
+* Tính năng mới năm 2026: Cross-account Safeguards, InvokeGuardrailChecks API và tích hợp AgentCore Policy.
+* Bắt đầu sử dụng: Thiết lập Content Filters, kiểm tra trên Bedrock Playground, điều chỉnh ngưỡng bảo vệ và sử dụng Guardrail Trace để theo dõi các yêu cầu bị chặn.
+
+### Hình ảnh minh họa
+
+![Ảnh chụp bài đăng](/images/3-BlogsPosted/blog2.png)
+
+### Tài liệu tham khảo
+
+1. [Amazon Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/)
+2. [AWS Documentation – Amazon Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)
+
+

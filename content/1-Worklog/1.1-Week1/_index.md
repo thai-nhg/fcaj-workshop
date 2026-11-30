@@ -1,57 +1,39 @@
 ---
 title: "Week 1 Worklog"
-date: 2024-01-01
+date: 2026-01-01
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 1 Objectives
 
-### Week 1 Objectives:
+* Self-study AWS at home before starting at the office (no office days this week).
+* Understand cloud computing and the AWS global infrastructure.
+* Learn the core service groups and how AWS pricing works.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks completed this week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start date | Completion date | Reference |
+| --- | --- | --- | --- | --- |
+| Monday | - Learned what cloud computing is <br> - The three service models: IaaS, PaaS, SaaS <br> - Benefits over owning servers: pay for what you use, scale quickly | 09/14/2026 | 09/14/2026 | [What is cloud computing?](https://aws.amazon.com/what-is-cloud-computing/) |
+| Tuesday | - Studied the AWS global infrastructure: <br>&emsp; + Regions, Availability Zones <br>&emsp; + Edge locations (used by CloudFront) <br> - How to choose a Region: latency, price, available services | 09/15/2026 | 09/15/2026 | [AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/) |
+| Wednesday | - Overview of the core service groups: <br>&emsp; + Compute: Amazon EC2 <br>&emsp; + Storage: Amazon S3 <br>&emsp; + Database: Amazon RDS <br>&emsp; + Networking and security: Amazon VPC, IAM | 09/16/2026 | 09/16/2026 | [Overview of Amazon Web Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html) |
+| Thursday | - Studied the shared responsibility model: AWS secures the infrastructure, the customer secures data and configuration <br> - Pricing models: On-Demand, Savings Plans, Spot <br> - The Free Tier and how to avoid unexpected charges | 09/17/2026 | 09/17/2026 | [Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/), [AWS Pricing](https://aws.amazon.com/pricing/) |
+| Friday | - Took the AWS Cloud Practitioner Essentials course on AWS Skill Builder <br> - Wrote notes on the key concepts to prepare for the first office week | 09/18/2026 | 09/18/2026 | [AWS Skill Builder](https://skillbuilder.aws/) |
 
+### Week 1 Achievements
 
-### Week 1 Achievements:
+* Understand what cloud computing is and why companies move to the cloud.
+* Can tell Regions, Availability Zones and edge locations apart.
+* Know the role of the core services: EC2, S3, RDS, VPC, IAM.
+* Understand the shared responsibility model and the basic AWS pricing models.
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+### References
 
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+1. [What is cloud computing? – AWS](https://aws.amazon.com/what-is-cloud-computing/)
+2. [AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
+3. [Overview of Amazon Web Services (whitepaper)](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html)
+4. [AWS Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/)
+5. [AWS Pricing](https://aws.amazon.com/pricing/)
+6. [AWS Skill Builder](https://skillbuilder.aws/)
